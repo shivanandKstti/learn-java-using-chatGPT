@@ -1,0 +1,24 @@
+🧩 Lesson 1: Introduction to Java
+💡 What Is Java?
+
+Java is a high-level, object-oriented, platform-independent programming language.
+Its key principle is “Write Once, Run Anywhere.”
+That’s possible because your Java code is compiled into bytecode, which runs on the JVM (Java Virtual Machine) — available on every OS.
+
+🧠 Java Execution Flow
+
+Here’s what happens when you run a program:
+
+You write your code → MyProgram.java
+
+You compile it → produces MyProgram.class (bytecode)
+
+The JVM executes the bytecode → actual program runs.
+
+🧮 Quick Concepts Recap
+Concept	                Meaning
+JDK	                    Java Development Kit – includes compiler (javac), JVM, tools
+JRE	                    Java Runtime Environment – needed to run Java programs
+JVM	                    Executes the bytecode – platform-specific implementation
+Bytecode	            Compiled Java code (.class file)
+Platform Independent	Runs anywhere JVM exists (Windows, macOS, Linux, etc.)
