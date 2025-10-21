@@ -22,3 +22,100 @@ JRE	                    Java Runtime Environment – needed to run Java programs
 JVM	                    Executes the bytecode – platform-specific implementation
 Bytecode	            Compiled Java code (.class file)
 Platform Independent	Runs anywhere JVM exists (Windows, macOS, Linux, etc.)
+
+📝 Your First Java Program  
+Here’s a simple Java program that prints “Hello, World!” to the console:
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+
+🚀 Lesson 2: Variables, Data Types, and Operators
+
+Let’s get into the heart of Java programming — how we store and manipulate data.
+🧩 Java Variables and Data Types
+Variables are containers for storing data values.
+In Java, every variable must be declared with a specific data type.
+Here are some common data types in Java:
+Data Type	    Description	            Example
+int	            Integer numbers	        int age = 25;
+double	        Floating-point numbers	double price = 19.99;
+char	        Single characters	    char grade = 'A';
+boolean	        True/false values	    boolean isJavaFun = true;
+String	        Sequence of characters	String name = "John";
+
+🧮 Operators in Java
+
+Operators are symbols that perform operations on variables and values.
+Here are some basic operators:
+Operator	Type	        Example
++	        Addition	    int sum = 5 + 3; // sum is 8
+-	        Subtraction	    int difference = 5 - 3; // difference is 2
+*	        Multiplication	int product = 5 * 3; // product is 15
+/	        Division	    int quotient = 6 / 3; // quotient is 2
+%	        Modulus	        int remainder = 5 % 2; // remainder is 1
+
+📝 Example: Using Variables and Operators
+
+public class AboutMe {
+    public static void main(String[] args) {
+        System.out.println("Hello, my name is John Doe.");
+        System.out.println("I am learning Java programming.");
+        System.out.println("I enjoy solving problems and building applications.");
+    }
+}
+
+📝 Example: Using Variables and Operators
+
+public class SimpleMath {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 5;
+
+        int sum = a + b;
+        int difference = a - b;
+        int product = a * b;
+        int quotient = a / b;
+        int remainder = a % b;
+
+        System.out.println("Sum: " + sum);
+        System.out.println("Difference: " + difference);
+        System.out.println("Product: " + product);
+        System.out.println("Quotient: " + quotient);
+        System.out.println("Remainder: " + remainder);
+    }
+}
+
+Java Reference Types:
+In addition to primitive data types, Java has reference types that refer to objects.
+Examples of reference types include:
+Arrays
+Objects
+Strings
+Strings are a special reference type in Java used to represent sequences of characters.
+String greeting = "Hello, World!";
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+
+🧠 Mini Quiz (Answer in Chat)
+
+What is the default value of a boolean variable in Java?
+a) true
+b) false
+c) null
+
+Ans: a and b
+
+Which of these can store decimal values?
+a) int
+b) double
+c) char
+
+Ans: b
+
+What is the result of 15 % 4?
+Ans: 3
